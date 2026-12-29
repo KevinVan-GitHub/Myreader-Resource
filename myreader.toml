@@ -1,15 +1,15 @@
-[source]
-name = "MyReader iOS Source"
-sourceIdentifier = "com.mirror.myreader.ios"
-sourceURL = "https://raw.githubusercontent.com/KevinVan-GitHub/myreader-source/main/source.json"
-
 [github]
 repo = "PoxenStudio/MyReader"
+# 如果你配置了 GH_TOKEN，altgen 会自动读取环境变量里的 token
+
+[source]
+name = "MyReader iOS Source"
+# source 允许字段：name, subtitle, description, icon_url, website, tint_color
 
 [app]
 name = "MyReader"
-bundleIdentifier = "com.xxx.myreader"
-developerName = "PoxenStudio"
+bundle_identifier = "com.xxx.myreader"
+developer_name = "PoxenStudio"
 
 [versions]
 asset_pattern = "^MyReader_[0-9.]+_ios_unsigned\\.ipa$"
