@@ -1,0 +1,19 @@
+[source]
+name = "MyReader iOS Source"
+sourceIdentifier = "com.mirror.myreader.ios"
+sourceURL = "https://raw.githubusercontent.com/KevinVan-GitHub/myreader-source/main/source.json"
+
+[github]
+repo = "PoxenStudio/MyReader"
+
+[app]
+name = "MyReader"
+bundleIdentifier = "com.xxx.myreader"
+developerName = "PoxenStudio"
+
+[versions]
+asset_pattern = "^MyReader_[0-9.]+_ios_unsigned\\.ipa$"
+version_source = "filename"
+version_pattern = "MyReader_([0-9.]+)_ios_unsigned\\.ipa"
+strip_v_prefix = true
+include_prereleases = false
