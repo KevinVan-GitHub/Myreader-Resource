@@ -1,0 +1,34 @@
+{
+  "name": "MyReader iOS Source",
+  "subtitle": "",
+  "description": "",
+  "apps": [
+    {
+      "name": "MyReader",
+      "bundleIdentifier": "com.xxx.myreader",
+      "developerName": "PoxenStudio",
+      "subtitle": "",
+      "localizedDescription": "",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "date": "2026-12-19T06:40:09Z",
+          "localizedDescription": "## Release Highlight\r\n* 有声书播放改为流式播放，性能更好\r\n* 支持MyBooks批注和漂流瓶的显示\r\n\r\n## What's Changed\r\n* feature(audiobook): Myreader实现流式播放 by @shiningsprk-arch in https://github.com/PoxenStudio/MyReader/pull/65\r\n* fix(tts): 系统 TTS 启动不再等待 Edge 探测 by @shiningsprk-arch in https://github.com/PoxenStudio/MyReader/pull/66\r\n* feat(settings):补全myreader的搜索覆盖项 by @shiningsprk-arch in https://github.com/PoxenStudio/MyReader/pull/67\r\n\r\n\r\n**Full Changelog**: https://github.com/PoxenStudio/MyReader/compare/0.10.4...0.11.0",
+          "downloadURL": "https://github.com/PoxenStudio/MyReader/releases/download/0.11.0/MyReader_0.11.0_ios_unsigned.ipa",
+          "size": 32903635
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.xxx.myreader",
+      "title": "MyReader 0.11.0 - 19 Dec 2026",
+      "identifier": "MyReader-release-0.11.0",
+      "caption": "MyReader 0.11.0 is available.",
+      "date": "2026-12-19T06:40:09Z",
+      "notify": true,
+      "url": "https://github.com/PoxenStudio/MyReader/releases/tag/0.11.0"
+    }
+  ]
+}
