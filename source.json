@@ -2,6 +2,7 @@
   "name": "MyReader iOS Source",
   "subtitle": "",
   "description": "",
+  "iconURL": "https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png",
   "apps": [
     {
       "name": "MyReader",
@@ -9,6 +10,7 @@
       "developerName": "PoxenStudio",
       "subtitle": "",
       "localizedDescription": "",
+      "iconURL": "https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png",
       "versions": [
         {
           "version": "0.11.0",
