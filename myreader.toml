@@ -5,12 +5,13 @@ repo = "PoxenStudio/MyReader"
 [source]
 name = "MyReader iOS Source"
 # source 允许字段：name, subtitle, description, icon_url, website, tint_color
-https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png
+icon_url = "https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png"
 
 [app]
 name = "MyReader"
 bundle_identifier = "com.xxx.myreader"
 developer_name = "PoxenStudio"
+icon_url = "https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png"
 
 [versions]
 asset_pattern = "^MyReader_[0-9.]+_ios_unsigned\\.ipa$"
