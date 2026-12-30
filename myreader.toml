@@ -5,6 +5,7 @@ repo = "PoxenStudio/MyReader"
 [source]
 name = "MyReader iOS Source"
 # source 允许字段：name, subtitle, description, icon_url, website, tint_color
+https://cdn.jsdelivr.net/gh/PoxenStudio/MyReader@develop/app/src-tauri/icons/ios/AppIcon-512@2x.png
 
 [app]
 name = "MyReader"
